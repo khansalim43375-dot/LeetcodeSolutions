@@ -360,6 +360,7 @@
 | [0735-asteroid-collision](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0844-backspace-string-compare) |
 | [0885-spiral-matrix-iii](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0885-spiral-matrix-iii) |
+| [1603-design-parking-system](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1603-design-parking-system) |
 | [2169-count-operations-to-obtain-zero](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/2390-removing-stars-from-a-string) |
@@ -389,6 +390,7 @@
 | [1267-count-servers-that-communicate](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1267-count-servers-that-communicate) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1512-number-of-good-pairs) |
+| [1603-design-parking-system](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1603-design-parking-system) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2351-first-letter-to-appear-twice](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/2351-first-letter-to-appear-twice) |
@@ -426,6 +428,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0232-implement-queue-using-stacks) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0449-serialize-and-deserialize-bst) |
+| [1603-design-parking-system](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1603-design-parking-system) |
 ## Binary Search
 |  |
 | ------- |
