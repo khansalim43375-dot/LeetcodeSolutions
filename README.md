@@ -17,6 +17,7 @@
 | [0076-minimum-window-substring](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0141-linked-list-cycle) |
@@ -72,6 +73,7 @@
 | [0058-length-of-last-word](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0257-binary-tree-paths) |
@@ -875,6 +877,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0127-word-ladder](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0200-number-of-islands) |
@@ -964,4 +967,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
