@@ -1,49 +1,59 @@
+class DisjointSet {
+    vector<int> parent, size;
 
-class Solution {
 public:
-    void DFS(int start, vector<bool>& visited,
-             const vector<vector<int>>& adj) {
+    DisjointSet(int n) {
+        parent.resize(n);
+        size.resize(n, 1);
 
-        visited[start] = true;
-
-        for(int it : adj[start]) {
-            if(!visited[it]) {
-                DFS(it, visited, adj);
-            }
-        }
+        for(int i = 0; i < n; i++)
+            parent[i] = i;
     }
 
-    int dfs(int V, const vector<vector<int>>& adj) {
-        int count = 0;
-        vector<bool> visited(V, false);
+    int find(int node) {
+        if(node == parent[node])
+            return node;
 
-        for(int i = 0; i < V; i++) {
-            if(!visited[i]) {
-                DFS(i, visited, adj);
-                count++;
-            }
-        }
-
-        return count;
+        return parent[node] = find(parent[node]);
     }
 
-    int findCircleNum(vector<vector<int>>& isConnected) {
-        int n = isConnected.size();
-        vector<vector<int>> adj(n);
+    void unionBySize(int u, int v) {
+        int ulp_u = find(u);
+        int ulp_v = find(v);
 
-        for(int i = 0; i < n; i++) {
-            for(int j = 0; j < n; j++) {
-                if(isConnected[i][j] == 1 && i != j) {
-                    adj[i].push_back(j);
-                    adj[j].push_back(i);
+        if(ulp_u == ulp_v) return;
+
+        if(size[ulp_u] < size[ulp_v]) {
+            parent[ulp_u] = ulp_v;
+            size[ulp_v] += size[ulp_u];
+        }
+        else {
+            parent[ulp_v] = ulp_u;
+            size[ulp_u] += size[ulp_v];
+        }
+    }
+};
+class Solution {
+  public:
+   
+    int findCircleNum(vector<vector<int>>& edges) {
+        int V = edges.size();
+        DisjointSet ds(V);
+        for(int i = 0; i < V; i++){
+            for(int j = 0; j < V; j++){
+                if(edges[i][j] == 1){
+                    ds.unionBySize(i,j);
                 }
             }
         }
-
-        return dfs(n, adj);
+       
+        int count = 0;
+        for(int i = 0; i < V; i++){
+            if(ds.find(i) == i) count++; 
+        }
+    return count;        
     }
 };
-
 
 // Synced seamlessly with LeetHub Pro
 // Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
