@@ -474,6 +474,7 @@
 | [0743-network-delay-time](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0802-find-eventual-safe-states) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1584-min-cost-to-connect-all-points](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -686,6 +687,7 @@
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1267-count-servers-that-communicate) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2096-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/2096-step-by-step-directions-from-a-binary-tree-node-to-another) |
@@ -745,6 +747,7 @@
 | [0547-number-of-provinces](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1267-count-servers-that-communicate) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1584-min-cost-to-connect-all-points](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -938,6 +941,7 @@
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1267-count-servers-that-communicate) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
