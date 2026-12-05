@@ -38,6 +38,7 @@
 | [0496-next-greater-element-i](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0496-next-greater-element-i) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0721-accounts-merge) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0888-fair-candy-swap](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0888-fair-candy-swap) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
@@ -87,6 +88,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0481-magical-string](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0481-magical-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0721-accounts-merge](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0721-accounts-merge) |
 | [0844-backspace-string-compare](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0917-reverse-only-letters) |
 | [0953-verifying-an-alien-dictionary](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0953-verifying-an-alien-dictionary) |
@@ -214,6 +216,7 @@
 | [0542-01-matrix](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0721-accounts-merge](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0735-asteroid-collision) |
 | [0812-largest-triangle-area](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0812-largest-triangle-area) |
@@ -314,6 +317,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0721-accounts-merge](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0721-accounts-merge) |
 | [0888-fair-candy-swap](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0912-sort-an-array) |
@@ -671,6 +675,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -745,6 +750,7 @@
 | [0130-surrounded-regions](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0721-accounts-merge) |
 | [1020-number-of-enclaves](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1020-number-of-enclaves) |
 | [1267-count-servers-that-communicate](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1267-count-servers-that-communicate) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -927,6 +933,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0783-minimum-distance-between-bst-nodes) |
