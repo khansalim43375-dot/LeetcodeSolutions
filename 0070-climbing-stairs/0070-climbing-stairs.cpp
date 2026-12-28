@@ -1,16 +1,18 @@
 class Solution {
 public:
     int climbStairs(int n) {
-    long long ways = 1;
-    long long ans = 1;
+        int prev2 = 1;
+        int prev1 = 1;
 
-        for (int k = 1; 2 * k <= n; k++) {
-            ways = ways * (n - 2*k + 2) * (n - 2*k + 1)
-                   / (k * (n - k + 1));
-
-            ans += ways;
+        for(int i = 2; i <= n; i++){
+            int curr = prev1 + prev2;
+            prev2 = prev1;
+            prev1 = curr;
         }
-
-        return ans;  
+    return prev1;    
     }
 };
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
