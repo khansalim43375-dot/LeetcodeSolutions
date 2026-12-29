@@ -223,6 +223,7 @@
 | [0721-accounts-merge](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0735-asteroid-collision) |
+| [0746-min-cost-climbing-stairs](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0812-largest-triangle-area](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0812-largest-triangle-area) |
 | [0827-making-a-large-island](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0827-making-a-large-island) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -631,6 +632,7 @@
 | [0410-split-array-largest-sum](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0410-split-array-largest-sum) |
 | [0413-arithmetic-slices](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0413-arithmetic-slices) |
 | [0542-01-matrix](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0542-01-matrix) |
+| [0746-min-cost-climbing-stairs](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0978-longest-turbulent-subarray](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0978-longest-turbulent-subarray) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
