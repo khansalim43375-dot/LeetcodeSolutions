@@ -470,6 +470,7 @@
 | [0162-find-peak-element](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0300-longest-increasing-subsequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0410-split-array-largest-sum) |
@@ -1117,4 +1118,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0062-unique-paths) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
