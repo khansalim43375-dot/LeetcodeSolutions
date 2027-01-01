@@ -140,6 +140,7 @@
 | [0009-palindrome-number](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0070-climbing-stairs) |
@@ -624,6 +625,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0119-pascals-triangle-ii) |
@@ -1105,4 +1107,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0075-sort-colors) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/khansalim43375-dot/LeetcodeSolutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
